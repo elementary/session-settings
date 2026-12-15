@@ -1,5 +1,5 @@
 [GNOME Session]
 Name=Pantheon (Wayland)
 RequiredComponents=@SESSION_COMPONENTS@
-FallbackSession=pantheon
+FallbackSession=@FALLBACK_SESSION@
 DesktopName=Pantheon
