@@ -8,10 +8,6 @@ desktop_targets = 'targets'
 desktop_sockets = 'sockets'
 desktop_services = 'services'
 
-shell_component = {
-    desktop_targets: 'io.elementary.gala',
-}
-
 required_components = {
     desktop_targets: gsd_components,
     desktop_sockets: keyring_components,
@@ -35,7 +31,6 @@ session_config = configure_file(
     input: 'gnome.session.conf.in',
     output: 'session.conf',
     configuration: {
-        'requires_component': shell_component[desktop_targets],
         'wants_required_components': '\n'.join(gnome_session_wanted_targets, gnome_session_wanted_sockets, gnome_session_wanted_services),
     },
     install_dir: systemd_userunitdir / 'gnome-session@pantheon-wayland.target.d',

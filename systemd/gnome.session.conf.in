@@ -1,4 +1,4 @@
 [Unit]
 @wants_required_components@
 
-Requires=@requires_component@.target
+Requires=io.elementary.gala.service
