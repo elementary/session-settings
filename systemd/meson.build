@@ -35,10 +35,3 @@ session_config = configure_file(
     },
     install_dir: systemd_userunitdir / 'gnome-session@pantheon-wayland.target.d',
 )
-
-if get_option('x11')
-    install_data(
-        session_config,
-        install_dir: systemd_userunitdir / 'gnome-session@pantheon.target.d',
-    )
-endif

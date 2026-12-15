@@ -49,10 +49,6 @@ endif
 
 subdir('session')
 
-if get_option('x11')
-    subdir('xsessions')
-endif
-
 if get_option('systemd')
     subdir('systemd')
 endif
