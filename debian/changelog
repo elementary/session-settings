@@ -1,3 +1,9 @@
+io.elementary.session-settings (9.1.0) resolute; urgency=medium
+
+  * New upstream release
+
+ -- Danielle Foré <danielle@elementary.io>  Fri, 18 Dec 2026 11:47:21 -0800
+
 io.elementary.session-settings (9.0.0) resolute; urgency=medium
 
   * New upstream release
