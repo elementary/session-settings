@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-09-04 16:11+0000\n"
+"POT-Creation-Date: 2026-12-18 19:47+0000\n"
 "PO-Revision-Date: 2025-08-08 14:55+0000\n"
 "Last-Translator: JieXu <xujie0739@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -19,18 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: wayland-sessions/pantheon-wayland.desktop.in:3
+#: wayland-sessions/pantheon-wayland.desktop.in:2
 msgid "Secure Session"
 msgstr "安全会话"
 
-#: wayland-sessions/pantheon-wayland.desktop.in:4
+#: wayland-sessions/pantheon-wayland.desktop.in:3
 msgid "Pantheon on Wayland"
 msgstr "Wayland 上的 Pantheon"
 
-#: xsessions/pantheon.desktop.in:3
-msgid "Classic Session"
-msgstr "经典会话"
+#~ msgid "Classic Session"
+#~ msgstr "经典会话"
 
-#: xsessions/pantheon.desktop.in:4
-msgid "Pantheon on X11"
-msgstr "X11 上的 Pantheon"
+#~ msgid "Pantheon on X11"
+#~ msgstr "X11 上的 Pantheon"

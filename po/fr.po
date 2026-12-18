@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-09-04 16:11+0000\n"
+"POT-Creation-Date: 2026-12-18 19:47+0000\n"
 "PO-Revision-Date: 2024-11-04 16:47+0000\n"
 "Last-Translator: Stella Ménier <stella.menier@gmx.de>\n"
-"Language-Team: French <https://l10n.elementary.io/projects/desktop/"
-"session-settings/fr/>\n"
+"Language-Team: French <https://l10n.elementary.io/projects/desktop/session-"
+"settings/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,21 +19,19 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.6.2\n"
 
-#: wayland-sessions/pantheon-wayland.desktop.in:3
+#: wayland-sessions/pantheon-wayland.desktop.in:2
 msgid "Secure Session"
 msgstr "Session sécurisée"
 
-#: wayland-sessions/pantheon-wayland.desktop.in:4
+#: wayland-sessions/pantheon-wayland.desktop.in:3
 msgid "Pantheon on Wayland"
 msgstr "Pantheon sur Wayland"
 
-#: xsessions/pantheon.desktop.in:3
-msgid "Classic Session"
-msgstr "Session classique"
+#~ msgid "Classic Session"
+#~ msgstr "Session classique"
 
-#: xsessions/pantheon.desktop.in:4
-msgid "Pantheon on X11"
-msgstr "Pantheon sur X11"
+#~ msgid "Pantheon on X11"
+#~ msgstr "Pantheon sur X11"
 
 #~ msgid "Compatibility Session"
 #~ msgstr "Session de compatibilité"
