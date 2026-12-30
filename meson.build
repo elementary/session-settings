@@ -6,8 +6,6 @@ i18n = import('i18n')
 prefix = get_option('prefix')
 datadir = join_paths(prefix, get_option('datadir'))
 
-gsd_dep = dependency('gnome-settings-daemon', version: '>= 3.36.0')
-
 gsd_components = [
     'org.gnome.SettingsDaemon.A11ySettings',
     'org.gnome.SettingsDaemon.Color',
