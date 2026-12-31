@@ -5,9 +5,7 @@ Maintainer: elementary <builds@elementary.io>
 Build-Depends:
     debhelper-compat (= 13),
     desktop-file-utils,
-    gnome-keyring,
     meson,
-    orca,
     systemd-dev
 Standards-Version: 3.9.6
 
