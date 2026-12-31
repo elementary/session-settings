@@ -6,8 +6,6 @@ Build-Depends:
     debhelper-compat (= 13),
     desktop-file-utils,
     gnome-keyring,
-    gnome-settings-daemon,
-    gnome-settings-daemon-dev,
     meson,
     orca,
     systemd-dev
