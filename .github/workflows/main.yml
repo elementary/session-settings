@@ -27,7 +27,7 @@ jobs:
     - name: Install Dependencies
       run: |
         apt update
-        apt install -y meson pkg-config systemd-dev
+        apt install -y meson pkgconf systemd-dev
 
     - name: Build
       run: |
