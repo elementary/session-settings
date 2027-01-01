@@ -6,6 +6,7 @@ Build-Depends:
     debhelper-compat (= 13),
     desktop-file-utils,
     meson,
+    pkgconf,
     systemd-dev
 Standards-Version: 3.9.6
 
